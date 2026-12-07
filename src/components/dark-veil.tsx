@@ -10,22 +10,22 @@ const DEFAULT_COLOR_B: Rgb = [0.66, 0.33, 0.97]
 const DEFAULT_COLOR_C: Rgb = [0.96, 0.44, 0.51]
 
 function hexToRgb(color: string, fallback: Rgb): Rgb {
-    const value = color.trim().replace(/^#/, "")
-    const hex =
-        value.length === 3
-            ? value
-                .split("")
-                .map((part) => part + part)
-                .join("")
-            : value.slice(0, 6)
+  const value = color.trim().replace(/^#/, "")
+  const hex =
+    value.length === 3
+      ? value
+          .split("")
+          .map((part) => part + part)
+          .join("")
+      : value.slice(0, 6)
 
-    if (!/^[0-9a-f]{6}$/i.test(hex)) return fallback
+  if (!/^[0-9a-f]{6}$/i.test(hex)) return fallback
 
-    return [
-        parseInt(hex.slice(0, 2), 16) / 255,
-        parseInt(hex.slice(2, 4), 16) / 255,
-        parseInt(hex.slice(4, 6), 16) / 255,
-    ]
+  return [
+    parseInt(hex.slice(0, 2), 16) / 255,
+    parseInt(hex.slice(2, 4), 16) / 255,
+    parseInt(hex.slice(4, 6), 16) / 255,
+  ]
 }
 
 const vertex = `
@@ -175,192 +175,192 @@ void main(){
 `
 
 type Props = {
-    // === ANIMATION ===
-    /** Velocidade da animação do padrão (0-2, default: 0.5) */
-    animationSpeed?: number
+  // === ANIMATION ===
+  /** Velocidade da animação do padrão (0-2, default: 0.5) */
+  animationSpeed?: number
 
-    /** Velocidade da rotação automática (0-1, default: 0.3) */
-    autoRotationSpeed?: number
+  /** Velocidade da rotação automática (0-1, default: 0.3) */
+  autoRotationSpeed?: number
 
-    // === COLORS ===
-    /** Primeira cor (hex) */
-    colorA?: string
+  // === COLORS ===
+  /** Primeira cor (hex) */
+  colorA?: string
 
-    /** Segunda cor (hex) */
-    colorB?: string
+  /** Segunda cor (hex) */
+  colorB?: string
 
-    /** Terceira cor (hex) */
-    colorC?: string
+  /** Terceira cor (hex) */
+  colorC?: string
 
-    /** Intensidade do blending entre cores (0-2, default: 1.0) */
-    colorBlendIntensity?: number
+  /** Intensidade do blending entre cores (0-2, default: 1.0) */
+  colorBlendIntensity?: number
 
-    // === INTERACTION ===
-    /** Quanto o cursor afeta o parallax visual (0-1, default: 0.35) */
-    pointerParallaxEffect?: number
+  // === INTERACTION ===
+  /** Quanto o cursor afeta o parallax visual (0-1, default: 0.35) */
+  pointerParallaxEffect?: number
 
-    /** Quanto o cursor afeta a rotação 3D (0-1, default: 0.01) */
-    pointerRotationEffect?: number
+  /** Quanto o cursor afeta a rotação 3D (0-1, default: 0.01) */
+  pointerRotationEffect?: number
 
-    // === 3D DEPTH ===
-    /** Intensidade da profundidade 3D (0-2, default: 1.0) */
-    depthIntensity?: number
+  // === 3D DEPTH ===
+  /** Intensidade da profundidade 3D (0-2, default: 1.0) */
+  depthIntensity?: number
 
-    // === PATTERN ===
-    /** Escala do padrão (0.5-3, default: 1.12) */
-    patternScale?: number
+  // === PATTERN ===
+  /** Escala do padrão (0.5-3, default: 1.12) */
+  patternScale?: number
 
-    // === EFFECTS ===
-    /** Intensidade da distorção/glitch (0-1, default: 0) */
-    glitchIntensity?: number
+  // === EFFECTS ===
+  /** Intensidade da distorção/glitch (0-1, default: 0) */
+  glitchIntensity?: number
 
-    // === ALPHA ===
-    /** Ponto em que o padrão começa a ficar visível (default: 0.12) */
-    alphaThreshold?: number
+  // === ALPHA ===
+  /** Ponto em que o padrão começa a ficar visível (default: 0.12) */
+  alphaThreshold?: number
 
-    /** Suavidade da transição do alpha (default: 0.02) */
-    alphaSoftness?: number
+  /** Suavidade da transição do alpha (default: 0.02) */
+  alphaSoftness?: number
 
-    className?: string
+  className?: string
 }
 
 export default function DarkVeil({
-    animationSpeed = 0.5,
-    autoRotationSpeed = 0.3,
-    colorA = "#3b82f6",
-    colorB = "#a855f7",
-    colorC = "#f43b68",
-    colorBlendIntensity = 1.0,
-    pointerParallaxEffect = 0.35,
-    pointerRotationEffect = 0.01,
-    depthIntensity = 1.0,
-    patternScale = 1.12,
-    glitchIntensity = 0,
-    alphaThreshold = 0.12,
-    alphaSoftness = 0.02,
-    className = "",
+  animationSpeed = 0.5,
+  autoRotationSpeed = 0.3,
+  colorA = "#3b82f6",
+  colorB = "#a855f7",
+  colorC = "#f43b68",
+  colorBlendIntensity = 1.0,
+  pointerParallaxEffect = 0.35,
+  pointerRotationEffect = 0.01,
+  depthIntensity = 1.0,
+  patternScale = 1.12,
+  glitchIntensity = 0,
+  alphaThreshold = 0.12,
+  alphaSoftness = 0.02,
+  className = "",
 }: Props) {
-    const ref = useRef<HTMLCanvasElement>(null)
+  const ref = useRef<HTMLCanvasElement>(null)
 
-    useEffect(() => {
-        const canvas = ref.current as HTMLCanvasElement
-        const parent = canvas.parentElement as HTMLElement
+  useEffect(() => {
+    const canvas = ref.current as HTMLCanvasElement
+    const parent = canvas.parentElement as HTMLElement
 
-        const renderer = new Renderer({
-            dpr: Math.min(window.devicePixelRatio, 2),
-            canvas,
-            alpha: true,
-            depth: false,
-            premultipliedAlpha: false,
-        })
+    const renderer = new Renderer({
+      dpr: Math.min(window.devicePixelRatio, 2),
+      canvas,
+      alpha: true,
+      depth: false,
+      premultipliedAlpha: false,
+    })
 
-        const gl = renderer.gl
-        gl.clearColor(0, 0, 0, 0)
-        const geometry = new Triangle(gl)
-        const pointer = new Vec2()
-        const pointerTarget = new Vec2()
-        const [redA, greenA, blueA] = hexToRgb(colorA, DEFAULT_COLOR_A)
-        const [redB, greenB, blueB] = hexToRgb(colorB, DEFAULT_COLOR_B)
-        const [redC, greenC, blueC] = hexToRgb(colorC, DEFAULT_COLOR_C)
+    const gl = renderer.gl
+    gl.clearColor(0, 0, 0, 0)
+    const geometry = new Triangle(gl)
+    const pointer = new Vec2()
+    const pointerTarget = new Vec2()
+    const [redA, greenA, blueA] = hexToRgb(colorA, DEFAULT_COLOR_A)
+    const [redB, greenB, blueB] = hexToRgb(colorB, DEFAULT_COLOR_B)
+    const [redC, greenC, blueC] = hexToRgb(colorC, DEFAULT_COLOR_C)
 
-        const program = new Program(gl, {
-            vertex,
-            fragment,
-            uniforms: {
-                uAnimationSpeed: { value: 0 },
-                uAutoRotationSpeed: { value: autoRotationSpeed },
-                uPointerParallaxEffect: { value: pointerParallaxEffect },
-                uPointerRotationEffect: { value: pointerRotationEffect },
-                uDepthIntensity: { value: depthIntensity },
-                uPatternScale: { value: patternScale },
-                uGlitchIntensity: { value: glitchIntensity },
-                uAlphaThreshold: { value: alphaThreshold },
-                uAlphaSoftness: { value: alphaSoftness },
-                uResolution: { value: new Vec2() },
-                uPointer: { value: pointer },
-                uColorA: { value: new Vec3(redA, greenA, blueA) },
-                uColorB: { value: new Vec3(redB, greenB, blueB) },
-                uColorC: { value: new Vec3(redC, greenC, blueC) },
-                uColorBlendIntensity: { value: colorBlendIntensity },
-            },
-        })
+    const program = new Program(gl, {
+      vertex,
+      fragment,
+      uniforms: {
+        uAnimationSpeed: { value: 0 },
+        uAutoRotationSpeed: { value: autoRotationSpeed },
+        uPointerParallaxEffect: { value: pointerParallaxEffect },
+        uPointerRotationEffect: { value: pointerRotationEffect },
+        uDepthIntensity: { value: depthIntensity },
+        uPatternScale: { value: patternScale },
+        uGlitchIntensity: { value: glitchIntensity },
+        uAlphaThreshold: { value: alphaThreshold },
+        uAlphaSoftness: { value: alphaSoftness },
+        uResolution: { value: new Vec2() },
+        uPointer: { value: pointer },
+        uColorA: { value: new Vec3(redA, greenA, blueA) },
+        uColorB: { value: new Vec3(redB, greenB, blueB) },
+        uColorC: { value: new Vec3(redC, greenC, blueC) },
+        uColorBlendIntensity: { value: colorBlendIntensity },
+      },
+    })
 
-        const mesh = new Mesh(gl, { geometry, program })
+    const mesh = new Mesh(gl, { geometry, program })
 
-        const resize = () => {
-            const w = parent.clientWidth
-            const h = parent.clientHeight
-            renderer.setSize(w, h)
-            program.uniforms.uResolution.value.set(w, h)
-        }
+    const resize = () => {
+      const w = parent.clientWidth
+      const h = parent.clientHeight
+      renderer.setSize(w, h)
+      program.uniforms.uResolution.value.set(w, h)
+    }
 
-        const onPointerMove = (event: PointerEvent) => {
-            const bounds = parent.getBoundingClientRect()
-            pointerTarget.set(
-                ((event.clientX - bounds.left) / bounds.width) * 2 - 1,
-                ((event.clientY - bounds.top) / bounds.height) * 2 - 1
-            )
-        }
+    const onPointerMove = (event: PointerEvent) => {
+      const bounds = parent.getBoundingClientRect()
+      pointerTarget.set(
+        ((event.clientX - bounds.left) / bounds.width) * 2 - 1,
+        ((event.clientY - bounds.top) / bounds.height) * 2 - 1,
+      )
+    }
 
-        const onPointerLeave = () => pointerTarget.set(0, 0)
+    const onPointerLeave = () => pointerTarget.set(0, 0)
 
-        window.addEventListener("resize", resize)
-        parent.addEventListener("pointermove", onPointerMove)
-        parent.addEventListener("pointerleave", onPointerLeave)
-        resize()
+    window.addEventListener("resize", resize)
+    parent.addEventListener("pointermove", onPointerMove)
+    parent.addEventListener("pointerleave", onPointerLeave)
+    resize()
 
-        const start = performance.now()
-        let frame = 0
+    const start = performance.now()
+    let frame = 0
 
-        const loop = () => {
-            const elapsed = (performance.now() - start) / 1000
-            program.uniforms.uAnimationSpeed.value = elapsed * animationSpeed
+    const loop = () => {
+      const elapsed = (performance.now() - start) / 1000
+      program.uniforms.uAnimationSpeed.value = elapsed * animationSpeed
 
-            pointer.x += (pointerTarget.x - pointer.x) * 0.08
-            pointer.y += (pointerTarget.y - pointer.y) * 0.08
+      pointer.x += (pointerTarget.x - pointer.x) * 0.08
+      pointer.y += (pointerTarget.y - pointer.y) * 0.08
 
-            program.uniforms.uAutoRotationSpeed.value = autoRotationSpeed
-            program.uniforms.uPointerParallaxEffect.value = pointerParallaxEffect
-            program.uniforms.uPointerRotationEffect.value = pointerRotationEffect
-            program.uniforms.uDepthIntensity.value = depthIntensity
-            program.uniforms.uPatternScale.value = patternScale
-            program.uniforms.uGlitchIntensity.value = glitchIntensity
-            program.uniforms.uAlphaThreshold.value = alphaThreshold
-            program.uniforms.uAlphaSoftness.value = alphaSoftness
-            program.uniforms.uColorBlendIntensity.value = colorBlendIntensity
+      program.uniforms.uAutoRotationSpeed.value = autoRotationSpeed
+      program.uniforms.uPointerParallaxEffect.value = pointerParallaxEffect
+      program.uniforms.uPointerRotationEffect.value = pointerRotationEffect
+      program.uniforms.uDepthIntensity.value = depthIntensity
+      program.uniforms.uPatternScale.value = patternScale
+      program.uniforms.uGlitchIntensity.value = glitchIntensity
+      program.uniforms.uAlphaThreshold.value = alphaThreshold
+      program.uniforms.uAlphaSoftness.value = alphaSoftness
+      program.uniforms.uColorBlendIntensity.value = colorBlendIntensity
 
-            renderer.render({ scene: mesh })
-            frame = requestAnimationFrame(loop)
-        }
+      renderer.render({ scene: mesh })
+      frame = requestAnimationFrame(loop)
+    }
 
-        loop()
+    loop()
 
-        return () => {
-            cancelAnimationFrame(frame)
-            window.removeEventListener("resize", resize)
-            parent.removeEventListener("pointermove", onPointerMove)
-            parent.removeEventListener("pointerleave", onPointerLeave)
-        }
-    }, [
-        animationSpeed,
-        autoRotationSpeed,
-        colorA,
-        colorB,
-        colorC,
-        colorBlendIntensity,
-        pointerParallaxEffect,
-        pointerRotationEffect,
-        depthIntensity,
-        patternScale,
-        glitchIntensity,
-        alphaThreshold,
-        alphaSoftness,
-    ])
+    return () => {
+      cancelAnimationFrame(frame)
+      window.removeEventListener("resize", resize)
+      parent.removeEventListener("pointermove", onPointerMove)
+      parent.removeEventListener("pointerleave", onPointerLeave)
+    }
+  }, [
+    animationSpeed,
+    autoRotationSpeed,
+    colorA,
+    colorB,
+    colorC,
+    colorBlendIntensity,
+    pointerParallaxEffect,
+    pointerRotationEffect,
+    depthIntensity,
+    patternScale,
+    glitchIntensity,
+    alphaThreshold,
+    alphaSoftness,
+  ])
 
-    return (
-        <canvas
-            ref={ref}
-            className={`pointer-events-none absolute inset-0 block h-full w-full ${className}`}
-        />
-    )
+  return (
+    <canvas
+      ref={ref}
+      className={`pointer-events-none absolute inset-0 block h-full w-full ${className}`}
+    />
+  )
 }

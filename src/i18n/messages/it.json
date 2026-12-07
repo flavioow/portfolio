@@ -1,154 +1,195 @@
 {
-    "metadata": {
-        "site": {
-            "name": "Flavi.oow",
-            "titleTemplate": "%s | Flavi.oow",
-            "defaultTitle": "Flavi.oow",
-            "description": "Sono Flávio Perusin, sviluppatore front-end specializzato nella creazione di interfacce eleganti e funzionali. Trasformo idee in prodotti digitali che le persone amano usare.",
-            "keywords": [
-                "sviluppatore",
-                "front-end",
-                "portfolio",
-                "sviluppatore creativo",
-                "creative coding",
-                "seo",
-                "accessibilita",
-                "responsivita",
-                "typescript",
-                "node",
-                "react",
-                "nextjs",
-                "tailwindcss",
-                "prisma",
-                "postgresql"
-            ],
-            "openGraphImageAlt": "Anteprima del sito portfolio Flavi.oow",
-            "author": {
-                "name": "Flávio Henrique Perusin de Souza",
-                "url": "https://github.com/flavioow"
-            },
-            "jsonLd": {
-                "alternateName": "Flavi.oow",
-                "websiteAlternateName": "Portfolio di Flávio Perusin",
-                "jobTitle": "Sviluppatore Front-end & Designer",
-                "occupationName": "Sviluppatore Front-end & Designer",
-                "occupationDescription": "Crea interfacce web moderne con attenzione a performance ed esperienza utente",
-                "organizationName": "Flavi.oow",
-                "skills": [
-                    "JavaScript",
-                    "TypeScript",
-                    "Next.js",
-                    "UI/UX Design",
-                    "Performance web",
-                    "Accessibilita",
-                    "Design systems"
-                ],
-                "knowsAbout": [
-                    "Sviluppo front-end",
-                    "Design di interfacce",
-                    "Performance web",
-                    "Accessibilita",
-                    "Design systems",
-                    "HTML",
-                    "CSS",
-                    "JavaScript",
-                    "Next.js"
-                ],
-                "sameAs": [
-                    "https://github.com/flavioow",
-                    "https://www.linkedin.com/in/flavioow/",
-                    "https://www.instagram.com/flavi.oow/"
-                ]
-            }
-        },
-        "routes": {
-            "home": {
-                "title": "Portfolio di Flávio Perusin - Sviluppatore Front-end & Designer",
-                "description": "Sono Flávio Perusin, sviluppatore front-end specializzato in interfacce eleganti, funzionali e creative. Trasformo idee insolite in prodotti digitali che le persone amano usare.",
-                "canonicalPath": "/",
-                "openGraphTitle": "Flavi.oow - Sviluppatore Front-end & Designer",
-                "openGraphDescription": "Esplora il portfolio di Flávio Perusin, focalizzato su sviluppo front-end, design di interfacce, performance, accessibilità e idee creative."
-            }
-        }
+  "metadata": {
+    "site": {
+      "name": "Flavi.oow",
+      "titleTemplate": "%s | Flavi.oow",
+      "defaultTitle": "Flavi.oow",
+      "description": "Sono Flávio Perusin, sviluppatore front-end specializzato nella creazione di interfacce eleganti e funzionali. Trasformo idee in prodotti digitali che le persone amano usare.",
+      "keywords": [
+        "sviluppatore",
+        "front-end",
+        "portfolio",
+        "sviluppatore creativo",
+        "creative coding",
+        "seo",
+        "accessibilita",
+        "responsivita",
+        "typescript",
+        "node",
+        "react",
+        "nextjs",
+        "tailwindcss",
+        "prisma",
+        "postgresql"
+      ],
+      "openGraphImageAlt": "Anteprima del sito portfolio Flavi.oow",
+      "author": {
+        "name": "Flávio Henrique Perusin de Souza",
+        "url": "https://github.com/flavioow"
+      },
+      "jsonLd": {
+        "alternateName": "Flavi.oow",
+        "websiteAlternateName": "Portfolio di Flávio Perusin",
+        "jobTitle": "Sviluppatore Front-end & Designer",
+        "occupationName": "Sviluppatore Front-end & Designer",
+        "occupationDescription": "Crea interfacce web moderne con attenzione a performance ed esperienza utente",
+        "organizationName": "Flavi.oow",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "Next.js",
+          "UI/UX Design",
+          "Performance web",
+          "Accessibilita",
+          "Design systems"
+        ],
+        "knowsAbout": [
+          "Sviluppo front-end",
+          "Design di interfacce",
+          "Performance web",
+          "Accessibilita",
+          "Design systems",
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Next.js"
+        ],
+        "sameAs": [
+          "https://github.com/flavioow",
+          "https://www.linkedin.com/in/flavioow/",
+          "https://www.instagram.com/flavi.oow/"
+        ]
+      }
     },
     "routes": {
-        "home": {
-            "hero": {
-                "title": "Piacere, sono",
-                "roles": {
-                    "developer": "programmatore front-end",
-                    "designer": "designer",
-                    "keyboardist": "tastierista",
-                    "artist": "artista",
-                    "brazilian": "brasiliano (olha a tabelaaa)",
-                    "handsome": "mooolto bello",
-                    "formula": "un appassionato di Formula 1",
-                    "science": "appassionato di scienza",
-                    "creative": "molto creativo"
-                }
-            },
-            "about": {
-                "description": "Creo esperienze digitali uniche",
-                "connector": "e",
-                "actions": {
-                    "github": {
-                        "label": "Esplora il mio GitHub"
-                    },
-                    "cv": {
-                        "label": "Guarda il mio CV",
-                        "href": "/assets/dev-general-en.pdf"
-                    }
-                }
-            }
-        },
-        "projects": {},
-        "blog": {}
-    },
-    "shared": {
-        "navbar": {
-            "projects": "Progetti",
-            "blog": "Blog",
-            "demos": "Demo"
-        },
-        "locales": {
-            "en": "Inglese",
-            "pt-BR": "Portoghese",
-            "it": "Italiano"
-        },
-        "footer": {},
-        "buttons": {}
-    },
-    "accessibility": {
-        "components": {
-            "languageToggle": {
-                "label": "Cambia lingua",
-                "current": "Lingua corrente: {locale}",
-                "changeTo": "Cambia lingua in {locale}"
-            },
-            "themeToggle": {
-                "toggle": "Cambia tema",
-                "toLight": "Passa al tema chiaro",
-                "toDark": "Passa al tema scuro"
-            },
-            "navbar": {
-                "mainNavigation": "Navigazione principale",
-                "homeLink": "Vai alla pagina iniziale"
-            },
-            "hero": {
-                "scene": "Sfondo interattivo decorativo della presentazione"
-            },
-            "loader": {
-                "label": "Caricamento portfolio"
-            }
-        },
-        "routes": {
-            "home": {
-                "about": {
-                    "github": "Apri il profilo GitHub di Flávio Perusin in una nuova scheda",
-                    "cv": "Apri il CV PDF di Flávio Perusin in una nuova scheda"
-                }
-            }
+      "home": {
+        "title": "Portfolio di Flávio Perusin - Sviluppatore Front-end & Designer",
+        "description": "Sono Flávio Perusin, sviluppatore front-end specializzato in interfacce eleganti, funzionali e creative. Trasformo idee insolite in prodotti digitali che le persone amano usare.",
+        "canonicalPath": "/",
+        "openGraphTitle": "Flavi.oow - Sviluppatore Front-end & Designer",
+        "openGraphDescription": "Esplora il portfolio di Flávio Perusin, focalizzato su sviluppo front-end, design di interfacce, performance, accessibilità e idee creative."
+      }
+    }
+  },
+  "routes": {
+    "home": {
+      "hero": {
+        "title": "Piacere, sono",
+        "roles": {
+          "developer": "programmatore front-end",
+          "designer": "designer",
+          "keyboardist": "tastierista",
+          "artist": "artista",
+          "brazilian": "brasiliano (olha a tabelaaa)",
+          "handsome": "mooolto bello",
+          "formula": "un appassionato di Formula 1",
+          "science": "appassionato di scienza",
+          "creative": "molto creativo"
         }
+      },
+      "about": {
+        "description": "Creo esperienze digitali uniche",
+        "connector": "e",
+        "actions": {
+          "github": {
+            "label": "Esplora il mio GitHub"
+          },
+          "cv": {
+            "label": "Guarda il mio CV",
+            "href": "/assets/dev-general-en.pdf"
+          }
+        },
+        "carousel": {
+          "items": {
+            "bardini": {
+              "title": "Giardino Bardini, Firenze",
+              "alt": "Terrazze del Giardino Bardini con vista su Firenze",
+              "description": "Una vista tranquilla su Firenze dalle terrazze del giardino."
+            },
+            "scopello": {
+              "title": "Tonnara di Scopello, Scopello",
+              "alt": "L'antica tonnara sulla costa di Scopello",
+              "description": "Un luogo simbolo della costa, dove l'antica tonnara incontra il mare siciliano."
+            },
+            "colosseum": {
+              "title": "Colosseo, Roma",
+              "alt": "Il Colosseo a Roma",
+              "subtitle": "Studio 04",
+              "description": "Uno sguardo all'antico anfiteatro nel cuore di Roma."
+            },
+            "harvest": {
+              "title": "Vendemmia, Roma",
+              "alt": "Un vigneto durante la vendemmia vicino a Roma",
+              "description": "Un momento tranquillo della stagione della vendemmia vicino a Roma."
+            },
+            "braies": {
+              "title": "Lago di Braies, Dolomiti",
+              "alt": "Il Lago di Braies circondato dalle Dolomiti",
+              "description": "Acque turchesi incorniciate dalle cime delle Dolomiti."
+            },
+            "trastevere": {
+              "title": "Trastevere, Roma",
+              "alt": "Una strada di Trastevere, Roma",
+              "description": "Uno scorcio di Trastevere, noto per le sue strade tortuose e le piazze vivaci."
+            }
+          }
+        }
+      }
     },
-    "forms": {}
+    "projects": {},
+    "blog": {}
+  },
+  "shared": {
+    "navbar": {
+      "projects": "Progetti",
+      "blog": "Blog",
+      "demos": "Demo"
+    },
+    "locales": {
+      "en": "Inglese",
+      "pt-BR": "Portoghese",
+      "it": "Italiano"
+    },
+    "footer": {},
+    "buttons": {}
+  },
+  "accessibility": {
+    "components": {
+      "languageToggle": {
+        "label": "Cambia lingua",
+        "current": "Lingua corrente: {locale}",
+        "changeTo": "Cambia lingua in {locale}"
+      },
+      "themeToggle": {
+        "toggle": "Cambia tema",
+        "toLight": "Passa al tema chiaro",
+        "toDark": "Passa al tema scuro"
+      },
+      "navbar": {
+        "mainNavigation": "Navigazione principale",
+        "homeLink": "Vai alla pagina iniziale"
+      },
+      "hero": {
+        "scene": "Sfondo interattivo decorativo della presentazione"
+      },
+      "loader": {
+        "label": "Caricamento portfolio"
+      },
+      "flexCarousel": {
+        "carousel": "Carosello di immagini",
+        "image": "Immagine {index}",
+        "openImage": "Apri il link per {title}",
+        "position": "{title}, {index} di {total}"
+      }
+    },
+    "routes": {
+      "home": {
+        "about": {
+          "github": "Apri il profilo GitHub di Flávio Perusin in una nuova scheda",
+          "cv": "Apri il CV PDF di Flávio Perusin in una nuova scheda"
+        }
+      }
+    }
+  },
+  "forms": {}
 }

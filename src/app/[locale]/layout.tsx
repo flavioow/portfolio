@@ -1,8 +1,8 @@
 import {
   Calligraffitti,
   EB_Garamond,
-  Geist,
-  Geist_Mono,
+  Manrope,
+  Playfair_Display,
 } from "next/font/google"
 import { hasLocale, NextIntlClientProvider } from "next-intl"
 import "@/styles/globals.css"
@@ -23,14 +23,14 @@ import {
 } from "@/i18n/seo"
 import { cn } from "@/lib/utils"
 
-const geist = Geist({
+const manrope = Manrope({
   subsets: ["latin"],
-  variable: "--font-geist",
+  variable: "--font-manrope",
 })
 
-const geistMono = Geist_Mono({
+const playfairDisplay = Playfair_Display({
   subsets: ["latin"],
-  variable: "--font-geist-mono",
+  variable: "--font-playfair-display",
 })
 
 const ebGaramond = EB_Garamond({
@@ -191,8 +191,8 @@ export default async function RootLayout({
       suppressHydrationWarning
       className={cn(
         "antialiased",
-        geist.variable,
-        geistMono.variable,
+        manrope.variable,
+        playfairDisplay.variable,
         ebGaramond.variable,
         calligraffitti.variable,
       )}>
