@@ -34,7 +34,7 @@ export function ImagePlane({ config, motionRef }: SceneConfigProps) {
       case "md":
         return 0.92
       case "lg":
-        return 1
+        return 0.94
       default:
         return 0.96
     }
@@ -45,7 +45,7 @@ export function ImagePlane({ config, motionRef }: SceneConfigProps) {
       case "md":
         return -0.01
       case "lg":
-        return 0.015
+        return 0
       default:
         return 0
     }
@@ -58,7 +58,7 @@ export function ImagePlane({ config, motionRef }: SceneConfigProps) {
       case "lg":
         return 0
       default:
-        return 0.23
+        return 0.12
     }
   })()
 

@@ -58,7 +58,7 @@ export default function About() {
         {t("description")}
       </ScrollReveal>
 
-      <div className="relative h-140 w-full overflow-hidden [transition:height_500ms_cubic-bezier(0.22,1,0.36,1)] has-[[data-focus-open]]:h-[min(90dvh,900px)]">
+      <div className="relative h-140 w-full overflow-hidden [transition:height_500ms_cubic-bezier(0.22,1,0.36,1)] has-data-focus-open:h-[min(90dvh,900px)]">
         <div className="pointer-events-none absolute top-0 left-0 z-10 block h-full w-30 bg-linear-to-r from-background to-background/0"></div>
         <div className="pointer-events-none absolute top-0 right-0 z-10 block h-full w-30 bg-linear-to-l from-background to-background/0"></div>
         <div className="z-0 h-full">
